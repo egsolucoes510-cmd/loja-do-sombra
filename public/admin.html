@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin - Sombra Store</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="admin-shell">
+      <header class="admin-header">
+        <div>
+          <p class="eyebrow">Painel local</p>
+          <h1>Sombra Store</h1>
+        </div>
+        <a class="secondary" href="/">Ver loja</a>
+      </header>
+
+      <section class="admin-card">
+        <h2>Configurações</h2>
+        <div class="form-grid">
+          <label>Nome da loja<input id="adminBrandName"></label>
+          <label>Slogan<input id="adminTagline"></label>
+          <label>Logo texto<input id="adminLogo"></label>
+          <label>Chave Pix<input id="adminPix"></label>
+          <label>Nome Pix<input id="adminPixName"></label>
+          <label>Cidade Pix<input id="adminPixCity"></label>
+          <label>WhatsApp suporte<input id="adminWhatsapp"></label>
+        </div>
+        <label>Aviso da vitrine<textarea id="adminAnnouncement"></textarea></label>
+        <button class="primary" id="saveStore">Salvar configurações</button>
+      </section>
+
+      <section class="admin-card">
+        <div class="admin-card-head">
+          <h2>Produtos</h2>
+          <button class="secondary" id="addProduct">Adicionar produto</button>
+        </div>
+        <div id="adminProducts"></div>
+      </section>
+
+      <section class="admin-card">
+        <h2>Pedidos</h2>
+        <div id="adminOrders"></div>
+      </section>
+    </div>
+
+    <script src="/admin.js"></script>
+  </body>
+</html>

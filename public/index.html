@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sombra Store</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="/">
+          <span class="brand-mark" id="brandMark">EGA</span>
+          <span>
+            <strong id="brandName">EGA Solutions</strong>
+            <small id="brandTagline">Produtos digitais</small>
+          </span>
+        </a>
+        <div class="top-actions">
+          <button class="wallet" id="walletButton">Carteira</button>
+          <button class="cart-button" id="openCart" aria-label="Abrir carrinho">0</button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero-card">
+          <div>
+            <p class="eyebrow">Loja oficial</p>
+            <h1>Produtos digitais com entrega rapida.</h1>
+            <p id="announcement">Configure sua loja no painel admin.</p>
+          </div>
+          <div class="hero-badge">
+            <span>PIX</span>
+            <strong>Manual</strong>
+          </div>
+        </section>
+
+        <label class="search-box">
+          <span>Buscar</span>
+          <input id="searchInput" type="search" placeholder="Buscar produto">
+        </label>
+
+        <section>
+          <div class="section-title">
+            <span></span>
+            <h2>Produtos em destaque</h2>
+          </div>
+          <div class="featured" id="featuredProducts"></div>
+        </section>
+
+        <section>
+          <div class="section-title">
+            <span></span>
+            <h2>Categorias</h2>
+          </div>
+          <div class="categories" id="categories"></div>
+        </section>
+
+        <section>
+          <div class="section-title">
+            <span></span>
+            <h2>Todos os produtos</h2>
+          </div>
+          <div class="product-grid" id="productGrid"></div>
+        </section>
+      </main>
+
+      <nav class="bottom-nav">
+        <a href="/">Perfil</a>
+        <button id="navCart">Carrinho</button>
+        <a href="#categories">Roleta</a>
+        <a href="#wallet">Carteira</a>
+        <a id="supportLink" href="#" target="_blank" rel="noreferrer">Suporte</a>
+      </nav>
+    </div>
+
+    <aside class="drawer" id="cartDrawer" aria-hidden="true">
+      <div class="drawer-panel">
+        <button class="close" id="closeCart">Fechar</button>
+        <h2>Carrinho</h2>
+        <div id="cartItems"></div>
+        <div class="cart-total">
+          <span>Total</span>
+          <strong id="cartTotal">R$ 0,00</strong>
+        </div>
+        <form id="checkoutForm" class="checkout-form">
+          <input name="name" placeholder="Seu nome" required>
+          <input name="email" type="email" placeholder="Seu e-mail" required>
+          <input name="whatsapp" placeholder="WhatsApp" required>
+          <button class="primary" type="submit">Gerar pedido Pix</button>
+        </form>
+        <div class="order-box" id="orderBox" hidden></div>
+      </div>
+    </aside>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

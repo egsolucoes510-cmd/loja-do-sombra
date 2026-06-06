@@ -1,0 +1,138 @@
+{
+  "brand": {
+    "name": "Sombra Store",
+    "tagline": "Produtos digitais, live e setup remoto",
+    "logoText": "S",
+    "supportUrl": "https://wa.me/5500000000000"
+  },
+  "settings": {
+    "pixKey": "configure-sua-chave-pix",
+    "pixName": "SOMBRA STORE",
+    "pixCity": "SAO PAULO",
+    "whatsapp": "5500000000000",
+    "announcement": "Compre pelo Pix e envie o comprovante no WhatsApp. Entrega manual ou digital conforme o produto."
+  },
+  "categories": [
+    {
+      "id": "destaques",
+      "name": "Produtos em Destaque",
+      "icon": "fire"
+    },
+    {
+      "id": "assinaturas",
+      "name": "Servicos remotos",
+      "icon": "play"
+    },
+    {
+      "id": "ferramentas",
+      "name": "Ferramentas",
+      "icon": "tool"
+    },
+    {
+      "id": "design",
+      "name": "Design e Produtividade",
+      "icon": "spark"
+    }
+  ],
+  "products": [
+    {
+      "id": "pack-design-social",
+      "category": "destaques",
+      "name": "Pack de Artes para Instagram",
+      "description": "Pacote com modelos de posts, stories e ofertas para comercio divulgar no Instagram e WhatsApp.",
+      "price": 29.9,
+      "stock": 25,
+      "delivery": "automatic",
+      "active": true,
+      "featured": true
+    },
+    {
+      "id": "template-link-bio",
+      "category": "ferramentas",
+      "name": "Template Link na Bio PRO",
+      "description": "Pagina pronta para divulgar WhatsApp, Instagram, produtos, links e servicos em um unico lugar.",
+      "price": 19.9,
+      "stock": 12,
+      "delivery": "automatic",
+      "active": true,
+      "featured": true
+    },
+    {
+      "id": "kit-overlays-live",
+      "category": "design",
+      "name": "Kit Overlay para Live",
+      "description": "Telas de live, banner, moldura de camera, tela de inicio e tela volto ja para stream.",
+      "price": 39.9,
+      "stock": 10,
+      "delivery": "manual",
+      "active": true,
+      "featured": true
+    },
+    {
+      "id": "consultoria-remota",
+      "category": "assinaturas",
+      "name": "Configuracao Remota Basica",
+      "description": "Atendimento remoto para configurar loja, catalogo, link de venda, WhatsApp ou ferramenta simples.",
+      "price": 79.9,
+      "stock": 6,
+      "delivery": "manual",
+      "active": true,
+      "featured": false
+    },
+    {
+      "id": "obs-configurado",
+      "category": "assinaturas",
+      "name": "OBS Configurado para Live",
+      "description": "Configuracao remota do OBS com cena limpa, audio basico, camera/celular e orientacao para transmitir.",
+      "price": 99.9,
+      "stock": 5,
+      "delivery": "manual",
+      "active": true,
+      "featured": true
+    },
+    {
+      "id": "setup-live-youtube",
+      "category": "assinaturas",
+      "name": "Setup de Live YouTube/TikTok",
+      "description": "Ajuste remoto para deixar sua live pronta com titulo, cena, audio, chat e teste de transmissao.",
+      "price": 129.9,
+      "stock": 4,
+      "delivery": "manual",
+      "active": true,
+      "featured": true
+    },
+    {
+      "id": "mini-site-comercial",
+      "category": "ferramentas",
+      "name": "Mini Site Comercial",
+      "description": "Pagina simples para divulgar negocio, servicos, produtos, mapa e botao direto para WhatsApp.",
+      "price": 149.9,
+      "stock": 3,
+      "delivery": "manual",
+      "active": true,
+      "featured": false
+    },
+    {
+      "id": "pacote-thumbnails",
+      "category": "design",
+      "name": "Pacote de 5 Thumbnails",
+      "description": "Cinco capas para YouTube, lives, jogos ou ofertas, entregues em imagem pronta para postar.",
+      "price": 49.9,
+      "stock": 8,
+      "delivery": "manual",
+      "active": true,
+      "featured": false
+    },
+    {
+      "id": "organizador-pc",
+      "category": "ferramentas",
+      "name": "Organizador de Arquivos do PC",
+      "description": "Ferramenta simples para organizar Downloads, separar arquivos por tipo e reduzir bagunca no computador.",
+      "price": 24.9,
+      "stock": 15,
+      "delivery": "manual",
+      "active": true,
+      "featured": false
+    }
+  ]
+}
